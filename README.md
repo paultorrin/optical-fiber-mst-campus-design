@@ -1,7 +1,7 @@
 # Diseño de una red de fibra óptica de costo mínimo para un campus universitario mediante teoría de grafos
 
 ## Descripción
-Script reproducible en Python (`red_fibra_optica_aem.py`) que modela el tendido de fibra óptica de un campus universitario como un grafo ponderado no dirigido de 7 nodos y 13 tendidos factibles (852 m acumulados) y calcula su Árbol de Expansión Mínima (322 m) mediante los algoritmos de Kruskal y Prim.
+Script reproducible en Python (`mst_campus_fiber_network.py`) que modela el tendido de fibra óptica de un campus universitario como un grafo ponderado no dirigido de 7 nodos y 13 tendidos factibles (852 m acumulados) y calcula su Árbol de Expansión Mínima (322 m) mediante los algoritmos de Kruskal y Prim.
 
 ## Propósito
 Servir como respaldo reproducible y verificable del diseño de red del trabajo aplicativo, contrastando la longitud óptima de cableado (322 m) frente a la línea base no optimizada (852 m, ahorro de 530 m o 62.21 %) y validando la convergencia entre ambos algoritmos.
@@ -13,4 +13,4 @@ Servir como respaldo reproducible y verificable del diseño de red del trabajo a
 
 ## Ejecución
 ```bash
-python red_fibra_optica_aem.py
+python mst_campus_fiber_network.py
