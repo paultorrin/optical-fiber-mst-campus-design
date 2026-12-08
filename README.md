@@ -1,4 +1,3 @@
-# ta_grupo4_red_fibra_optica_aem
 # Diseño de una red de fibra óptica de costo mínimo para un campus universitario mediante teoría de grafos
 
 ## Descripción
